@@ -7,7 +7,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 py-8 text-center">
 
         <p className="text-sm text-slate-300">
-          © 2022 Yasir Ali - Amazon Private Label FBA Expert. All rights reserved.
+          © 2022 Yasir Aslam - Amazon Private Label FBA Expert. All rights reserved.
         </p>
 
 

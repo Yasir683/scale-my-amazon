@@ -35,3 +35,123 @@ body {
     transform: scaleX(1);
   }
 }
+
+@keyframes whatsappFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+
+/* Modern Scroll Indicator Floating Animation */
+
+@keyframes heroScrollFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+.hero-scroll-float {
+  animation: heroScrollFloat 3s ease-in-out infinite;
+}
+
+
+/* Animated Mouse Dot with Orange Glow */
+
+@keyframes heroMouseDot {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+
+  75% {
+    transform: translateY(11px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+}
+
+.hero-mouse-dot {
+  animation: heroMouseDot 1.8s ease-in-out infinite;
+  box-shadow: 0 0 8px rgba(255, 153, 0, 0.8);
+}
+
+
+/* Smooth Downward Arrow Animation */
+
+@keyframes heroScrollArrow {
+  0%, 100% {
+    transform: translateY(-2px);
+    opacity: 0.5;
+  }
+
+  50% {
+    transform: translateY(3px);
+    opacity: 1;
+  }
+}
+
+.hero-scroll-arrow {
+  animation: heroScrollArrow 1.8s ease-in-out infinite;
+}
+
+
+/* Pause Floating Animation on Hover */
+
+.hero-scroll-float:hover {
+  animation-play-state: paused;
+}
+
+
+/* Smooth Scrolling */
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-scroll-float,
+  .hero-mouse-dot,
+  .hero-scroll-arrow {
+    animation: none !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@keyframes bannerLogoFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.banner-logo-float {
+  animation: bannerLogoFloat 4s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .banner-logo-float {
+    animation: none !important;
+  }
+}

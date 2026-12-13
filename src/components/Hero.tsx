@@ -1,243 +1,283 @@
-// components/Hero.tsx
-
 "use client";
 
 import Image from "next/image";
-import { Mail, ChevronDown } from "lucide-react";
-import FadeIn from "@/components/animations/FadeIn";
+import {
+  Mail,
+  ArrowUpRight,
+  ArrowDown,
+  CheckCircle2,
+  MessageCircle,
+} from "lucide-react";
 
+import FadeIn from "@/components/animations/FadeIn";
 
 export default function Hero() {
   return (
     <section
-      id="top"
-      className="relative overflow-hidden bg-gradient-to-b from-[#0B1F3A] via-[#0B1F3A] to-[#1a3a5c]"
+  id="profile"
+      className="relative flex min-h-[100svh] w-full flex-col overflow-hidden bg-[#F7F5F0] pb-5 pt-[110px]"
     >
+      {/* Premium Background Effects */}
+      <div className="pointer-events-none absolute -right-40 -top-40 h-[400px] w-[400px] rounded-full bg-[#E7DAC5]/40 blur-[120px]" />
 
-      <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-20 pt-14 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8 lg:pb-24 lg:pt-20">
+      <div className="pointer-events-none absolute -bottom-40 -left-40 h-[350px] w-[350px] rounded-full bg-white/70 blur-[100px]" />
 
+      {/* Main Content */}
+      <div className="relative mx-auto grid w-full max-w-[1280px] flex-1 items-center gap-8 px-6 py-4 sm:px-10 lg:grid-cols-[1.15fr_0.85fr] lg:gap-14 lg:px-12">
 
-        {/* Left Content */}
-
+        {/* LEFT SIDE CONTENT */}
         <FadeIn direction="left">
 
+          <div className="max-w-[600px]">
 
-          <div>
+            {/* Small Section Heading */}
+            <div className="flex items-center gap-3">
 
+              <span className="h-[2px] w-8 bg-[#C77A28]" />
 
-            <FadeIn delay={0.1}>
-              <h1 className="text-balance text-4xl font-extrabold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl">
-                Yasir <span className="text-[#FF9900]">Ali</span>
-              </h1>
-            </FadeIn>
+              <span className="text-[10px] font-semibold uppercase tracking-[0.2em] text-[#A85B15]">
 
+                Meet Your Amazon Expert
 
-
-            <FadeIn delay={0.2}>
-
-              <p className="mt-4 text-xl font-semibold text-[#FF9900] sm:text-2xl">
-                Amazon Virtual Assistant & E-commerce Expert
-              </p>
-
-            </FadeIn>
-
-
-
-
-            <FadeIn delay={0.3}>
-
-              <p className="mt-5 max-w-xl text-pretty leading-relaxed text-slate-300">
-                4+ Years of Strategic Excellence in scaling Amazon businesses.
-                Specializing in revenue optimization market expansion and
-                data driven growth strategies that transform struggling sellers
-                into market leaders.
-              </p>
-
-            </FadeIn>
-
-
-
-
-            <FadeIn delay={0.4}>
-
-              <blockquote className="mt-6 max-w-xl border-l-4 border-[#FF9900] pl-4 text-sm italic leading-relaxed text-slate-400">
-
-                Trusted by businesses worldwide to generate strong Amazon
-                growth through expert optimization and proven strategies.
-
-              </blockquote>
-
-            </FadeIn>
-
-
-
-
-            <FadeIn delay={0.5}>
-
-              <div className="mt-6 flex flex-wrap gap-3">
-
-                <span className="rounded-lg bg-[#FF9900] px-4 py-2 text-sm font-semibold text-[#0B1F3A]">
-                  Amazon Seller Central Expert
-                </span>
-
-
-                <span className="rounded-lg border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
-                  PPC Strategy
-                </span>
-
-
-                <span className="rounded-lg border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
-                  Listing Optimization
-                </span>
-
-              </div>
-
-            </FadeIn>
-
-
-
-
-
-            <FadeIn delay={0.6}>
-
-              <div className="mt-8 flex flex-wrap gap-4">
-
-
-                <a
-                  href="https://wa.me/923097697339"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-xl bg-[#25D366] px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-[#25D366]/20 transition hover:bg-[#1da851]"
-                >
-
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="h-4 w-4"
-                  >
-
-                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-
-                  </svg>
-
-                  WhatsApp
-
-                </a>
-
-
-
-
-                <a
-                  href="mailto:yasirchaudharybwn@email.com"
-                  className="inline-flex items-center gap-2 rounded-xl border border-white/15 bg-white/5 px-6 py-3 text-sm font-semibold text-white transition hover:bg-white/10"
-                >
-
-                  <Mail className="h-4 w-4" />
-
-                  Email
-
-                </a>
-
-
-              </div>
-
-
-            </FadeIn>
-
-
-          </div>
-
-
-        </FadeIn>
-
-
-
-
-
-
-        {/* Right Image */}
-
-
-        <FadeIn direction="right" delay={0.3}>
-
-
-          <div className="relative mx-auto w-full max-w-md">
-
-
-            <div className="relative overflow-hidden rounded-3xl ring-1 ring-white/10 shadow-2xl">
-
-
-              <Image
-                alt="Portrait of Yasir Ali"
-                width={1024}
-                height={1536}
-                className="h-auto w-full object-cover"
-                src="/yasir-profile.png"
-                priority
-              />
-
-
-
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#0B1F3A]/95 via-[#0B1F3A]/70 to-transparent px-6 pb-5 pt-16 text-center">
-
-
-                <p className="text-lg font-bold text-white">
-                  Yasir Ali
-                </p>
-
-
-                <p className="text-sm font-medium text-[#FF9900]">
-                  Expert at Scale My Amazon
-                </p>
-
-
-              </div>
-
+              </span>
 
             </div>
 
+            {/* Main Name */}
+            <h2 className="mt-3 text-[clamp(32px,5.8svh,46px)] font-semibold leading-tight tracking-tight text-[#18212B]">
+
+              Yasir Aslam<span className="text-[#C77A28]">.</span>
+
+            </h2>
+
+            {/* Professional Designation */}
+            <p className="mt-2 text-[clamp(14px,2.6svh,19px)] font-medium leading-relaxed text-[#A85B15]">
+
+              Amazon Virtual Assistant &amp; E-commerce Expert
+
+            </p>
+
+            {/* Description */}
+            <p className="mt-3 max-w-xl text-[clamp(13px,2.1svh,15px)] leading-[1.75] text-[#59616B]">
+
+              Helping Amazon brands scale through strategic
+              account management, revenue optimization,
+              market expansion and data-driven growth
+              strategies designed for sustainable success.
+
+            </p>
+
+            {/* Experience Highlight */}
+            <div className="mt-4 flex items-center gap-4 border-y border-[#DDDAD3] py-3">
+
+              <span className="text-[36px] font-semibold leading-none tracking-tight text-[#18212B]">
+
+                4<span className="text-[#C77A28]">+</span>
+
+              </span>
+
+              <span className="h-9 w-px bg-[#D5D0C7]" />
+
+              <div>
+
+                <p className="text-[13px] font-semibold text-[#18212B]">
+
+                  Years of Strategic Experience
+
+                </p>
+
+                <p className="mt-1 text-[11px] text-[#73777D]">
+
+                  Amazon &amp; E-commerce Management
+
+                </p>
+
+              </div>
+
+            </div>
+
+            {/* Expertise */}
+            <div className="mt-4 grid gap-x-5 gap-y-3 sm:grid-cols-2">
+
+              {[
+                "Amazon Seller Central Expert",
+                "PPC Strategy",
+                "Listing Optimization",
+                "Private Label Management",
+              ].map((skill) => (
+
+                <div
+                  key={skill}
+                  className="flex items-center gap-2"
+                >
+
+                  <CheckCircle2
+                    className="h-4 w-4 shrink-0 text-[#A85B15]"
+                    strokeWidth={1.7}
+                  />
+
+                  <span className="text-xs font-medium text-[#414954]">
+
+                    {skill}
+
+                  </span>
+
+                </div>
+
+              ))}
+
+            </div>
+
+            {/* Compact Professional Quote */}
+            <blockquote className="mt-4 border-l-2 border-[#C77A28] pl-3 text-xs italic leading-relaxed text-[#73777D]">
+
+              Trusted by businesses worldwide to generate strong
+              Amazon growth through expert optimization and
+              proven strategies.
+
+            </blockquote>
+
+            {/* Contact Buttons */}
+            <div className="mt-5 flex flex-wrap items-center gap-3">
+
+              {/* WhatsApp */}
+              <a
+                href="https://wa.me/923097697339"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center justify-center gap-2.5 rounded-lg bg-[#18212B] px-5 py-3 text-xs font-semibold text-white shadow-[0_6px_20px_rgba(24,33,43,0.12)] transition-all duration-300 motion-safe:hover:-translate-y-1 hover:bg-[#303C49]"
+              >
+
+                <MessageCircle
+                  className="h-4 w-4"
+                  strokeWidth={1.8}
+                />
+
+                Let's Connect
+
+                <ArrowUpRight
+                  className="h-3.5 w-3.5 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5"
+                />
+
+              </a>
+
+              {/* Email */}
+              <a
+                href="mailto:yasirchaudharybwn@email.com"
+                className="inline-flex items-center justify-center gap-2 rounded-lg border border-[#D5D0C7] bg-white/60 px-5 py-3 text-xs font-semibold text-[#18212B] transition-all duration-300 motion-safe:hover:-translate-y-1 hover:border-[#C77A28] hover:bg-white"
+              >
+
+                <Mail
+                  className="h-4 w-4"
+                  strokeWidth={1.7}
+                />
+
+                Email Me
+
+              </a>
+
+            </div>
 
           </div>
 
+        </FadeIn>
+
+        {/* RIGHT SIDE PROFILE IMAGE */}
+        <FadeIn direction="right" delay={0.3}>
+
+          <div className="relative mx-auto w-full max-w-[400px]">
+
+            {/* Decorative Top Frame */}
+            <div className="pointer-events-none absolute -right-3 -top-3 h-20 w-20 rounded-tr-2xl border-r border-t border-[#C77A28]/50" />
+
+            {/* Decorative Bottom Frame */}
+            <div className="pointer-events-none absolute -bottom-3 -left-3 h-20 w-20 rounded-bl-2xl border-b border-l border-[#C77A28]/50" />
+
+            {/* Premium Image Container */}
+            <div className="group relative overflow-hidden rounded-2xl border border-[#E3DED5] bg-white p-2 shadow-[0_15px_45px_rgba(24,33,43,0.10)]">
+
+              {/* Responsive Image Height */}
+              <div className="relative aspect-square w-full overflow-hidden rounded-xl lg:aspect-auto lg:h-[clamp(240px,calc(100svh-240px),420px)]">
+
+                <Image
+                  src="/Executive Office Portrait.png"
+                  alt="Yasir Aslam - Amazon Private Label Expert"
+                  fill
+                  sizes="(max-width: 1024px) 90vw, 400px"
+                  className="object-cover object-[center_40%] transition-transform duration-700 motion-safe:group-hover:scale-[1.025]"
+                />
+
+              </div>
+
+              {/* Compact Profile Information */}
+              <div className="flex items-center justify-between gap-3 px-3 py-3">
+
+                <div>
+
+                  <p className="text-base font-semibold tracking-tight text-[#18212B]">
+
+                    Yasir Aslam
+
+                  </p>
+
+                  <p className="mt-0.5 text-[11px] font-medium text-[#A85B15]">
+
+                    Expert at Scale My Amazon
+
+                  </p>
+
+                </div>
+
+                <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-[#E4DFD6] bg-[#F7F5F0] text-[#A85B15]">
+
+                  <ArrowUpRight
+                    className="h-4 w-4"
+                    strokeWidth={1.6}
+                    aria-hidden="true"
+                  />
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
 
         </FadeIn>
 
-
-
       </div>
 
-
-
-
-
-      {/* Scroll Down */}
-
+      {/* Animated Scroll Indicator */}
       <FadeIn delay={0.8}>
 
-        <div className="flex justify-center pb-8">
+        <div className="relative flex justify-center pt-3">
 
           <a
-            href="#about"
-            aria-label="Scroll to next section"
+            href="#services"
+            aria-label="Explore my services"
+            className="group flex items-center gap-3 rounded-full border border-[#DDDAD3] bg-white/60 px-4 py-2 transition-all duration-300 hover:border-[#C77A28] hover:bg-white"
           >
 
-            <ChevronDown className="h-7 w-7 animate-bounce text-[#FF9900]" />
+            <span className="text-[9px] font-semibold uppercase tracking-[0.15em] text-[#59616B]">
+
+              Explore My Services
+
+            </span>
+
+            <ArrowDown
+              className="h-3.5 w-3.5 text-[#A85B15] motion-safe:animate-bounce"
+              strokeWidth={1.7}
+            />
 
           </a>
 
         </div>
 
-
       </FadeIn>
 
-
+      {/* Bottom Divider */}
+      <div className="absolute inset-x-0 bottom-0 h-px bg-[#E3DED5]" />
 
     </section>
   );
