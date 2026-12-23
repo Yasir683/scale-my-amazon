@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     description:
       "Explore Yasir Aslam's professional portfolio, Amazon Private Label services, expertise, and success stories.",
     type: "website",
-    url: "https://scale-my-amazon.vercel.app/",
+    url: "https://yasir-aslam-portfolio.vercel.app/",
     siteName: "Yasir Aslam Portfolio",
   },
 
